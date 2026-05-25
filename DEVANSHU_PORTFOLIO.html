@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devanshu Khandvi | Portfolio</title>
+
+    <style>
+        /* GLOBAL */
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: #f4f6fa;
+            color: #1a1a1a;
+            scroll-behavior: smooth;
+        }
+
+        /* NAVBAR */
+        nav {
+            position: fixed;
+            width: 100%;
+            top: 0;
+            background: #0A1A44; /* Navy Blue */
+            padding: 15px 0;
+            z-index: 1000;
+            border-bottom: 2px solid #0F2457;
+        }
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            display: flex;
+            justify-content: center;
+        }
+        nav li {
+            margin: 0 25px;
+        }
+        nav a {
+            text-decoration: none;
+            color: #ffffff;
+            font-size: 18px;
+            letter-spacing: 1px;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            opacity: 0.7;
+        }
+
+        /* HEADER */
+        header {
+            background: #0A1A44;
+            color: #ffffff;
+            text-align: center;
+            padding: 150px 20px 110px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 55px;
+            letter-spacing: 2px;
+        }
+        header p {
+            margin-top: 12px;
+            font-size: 22px;
+            opacity: 0.9;
+        }
+
+        /* SECTIONS */
+        section {
+            max-width: 950px;
+            margin: 90px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 0 18px rgba(0,0,0,0.08);
+            border-left: 6px solid #0A1A44;
+        }
+        h2 {
+            margin-top: 0;
+            font-size: 28px;
+            color: #0A1A44;
+            letter-spacing: 1px;
+        }
+
+        /* SKILLS */
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        .skill {
+            background: #0A1A44;
+            color: white;
+            padding: 10px 18px;
+            border-radius: 4px;
+            font-size: 15px;
+            letter-spacing: 0.5px;
+            transition: 0.3s;
+        }
+        .skill:hover {
+            background: #122861;
+            transform: scale(1.05);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 650px) {
+            header h1 { font-size: 40px; }
+            nav li { margin: 0 12px; }
+            nav a { font-size: 16px; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <ul>
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER -->
+    <header id="home">
+        <h1>Devanshu Khandvi</h1>
+        <p>Computer Engineer • Web Developer • Problem Solver</p>
+    </header>
+
+    <!-- ABOUT ME -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            I am Devanshu Khandvi, a Computer Engineering student with a passion for 
+            building efficient, elegant and user-friendly digital solutions.  
+            I enjoy exploring new technologies, solving real-world problems, 
+            and turning ideas into functional systems through code, logic and creativity.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+        <h2>Skills</h2>
+
+        <div class="skills-list">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript</span>
+            <span class="skill">C</span>
+            <span class="skill">C++</span>
+            <span class="skill">Python</span>
+            <span class="skill">Data Structures</span>
+            <span class="skill">Algorithms</span>
+            <span class="skill">Operating Systems</span>
+            <span class="skill">DBMS</span>
+            <span class="skill">Computer Networks</span>
+            <span class="skill">OOP</span>
+            <span class="skill">Embedded Systems</span>
+            <span class="skill">Git & GitHub</span>
+            <span class="skill">UI/UX Basics</span>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: khandvidevanshu@gmail.com</p>
+        <p>Phone: +91 8160658885</p>
+        <p>LinkedIn: https://www.linkedin.com/in/devanshu-khandvi-8396bb411/ </p>
+    </section>
+
+</body>
+</html>
